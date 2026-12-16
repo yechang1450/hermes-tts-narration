@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local TTS build/cache/output artifacts
+work/
+out/
+*.mp3
+*.wav
+*.raw.mp3
+*.log
+
+# Secrets
+.env
+.env.*
